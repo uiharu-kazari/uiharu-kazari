@@ -1,14 +1,14 @@
-# Hi there 👋
+# <b>👋, 🌏❕</b>
 
-## About me
+## 💻 <i>About me</i>
 
-I'm a mathematician and software engineer based in Tokyo. I earned my PhD in mathematics at Kyoto University, where I worked on topological data analysis (TDA), particularly multiparameter persistence.
+- **PhD in Mathematics**, focused on **Topological Data Analysis (TDA)**
+- Building **web-native TDA tools** and interactive visualization
+- Full-stack: **React/TypeScript**, **FastAPI**, **PostgreSQL**
+- **Hobbies**: hiking ⛰️, bouldering 🧗, cycling 🚴‍♂️, driving 🚙
+- **Location**: 🗻 Tokyo / Japan
 
-I build open-source tools for [topological data analysis](https://github.com/topo-lab/tda) and [optimal transport](https://github.com/topo-lab/ot). The libraries have Rust cores, Python and TypeScript interfaces, and interactive demos that run in the browser via WebAssembly.
 
-I'm currently exploring topological deep learning and AI-assisted formalization in Lean 4. In my full-stack work, I use React, TypeScript, Python, FastAPI, and PostgreSQL.
-
-Outside of code, I like hiking, bouldering, cycling, and driving.
 
 ---
 ## 🎆 <i>Tech stacks</i>
